@@ -182,6 +182,10 @@
         {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-private.srs",
           "type": "srs"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/private.srs",
+          "type": "srs"
         }
       ]
     }
