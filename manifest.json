@@ -188,6 +188,66 @@
           "type": "srs"
         }
       ]
+    },
+    {
+      "id": "airlane-iran",
+      "displayName": "AirLane-伊朗直连",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/Chocolate4U/Iran-sing-box-rules/rule-set/geosite-ir.srs",
+          "type": "srs"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Chocolate4U/Iran-sing-box-rules/rule-set/geoip-ir.srs",
+          "type": "srs"
+        }
+      ]
+    },
+    {
+      "id": "airlane-iran-blocked",
+      "displayName": "AirLane-伊朗被墙",
+      "sources": [
+        {
+          "url": "https://github.com/bootmortis/sing-geosite/releases/latest/download/geosite-proxy.srs",
+          "type": "srs"
+        }
+      ]
+    },
+    {
+      "id": "airlane-russia",
+      "displayName": "AirLane-俄罗斯直连",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-ru.srs",
+          "type": "srs"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/ru.srs",
+          "type": "srs"
+        }
+      ]
+    },
+    {
+      "id": "airlane-ru-blocked",
+      "displayName": "AirLane-俄罗斯被墙",
+      "sources": [
+        {
+          "url": "https://github.com/1andrevich/Re-filter-lists/releases/latest/download/ruleset-domain-refilter_domains.srs",
+          "type": "srs"
+        },
+        {
+          "url": "https://github.com/1andrevich/Re-filter-lists/releases/latest/download/ruleset-ip-refilter_ipsum.srs",
+          "type": "srs"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/1andrevich/Re-filter-lists/main/community.lst",
+          "type": "clash-list"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/1andrevich/Re-filter-lists/main/community_ips.lst",
+          "type": "clash-list"
+        }
+      ]
     }
   ]
 }

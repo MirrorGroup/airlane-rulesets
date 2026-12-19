@@ -4,8 +4,11 @@
 
 | 上游 | 用于 |
 |---|---|
-| SagerNet/sing-geosite（MIT，数据源自 v2ray domain-list-community） | airlane-cn, airlane-ads, airlane-google, airlane-microsoft, airlane-apple, airlane-streaming, airlane-gaming, airlane-social, airlane-dev, airlane-private |
-| Loyalsoldier/geoip（MaxMind GeoLite2 等） | airlane-cn |
+| SagerNet/sing-geosite（MIT，数据源自 v2ray domain-list-community） | airlane-cn, airlane-ads, airlane-google, airlane-microsoft, airlane-apple, airlane-streaming, airlane-gaming, airlane-social, airlane-dev, airlane-private, airlane-russia |
+| Loyalsoldier/geoip（MaxMind GeoLite2 等） | airlane-cn, airlane-private, airlane-russia |
+| Chocolate4U/Iran-sing-box-rules | airlane-iran |
+| bootmortis/iran-hosted-domains（sing-geosite 发布） | airlane-iran-blocked |
+| 1andrevich/Re-filter-lists | airlane-ru-blocked |
 | Loyalsoldier/cn-blocked-domain | airlane-gfw |
 | gfwlist/gfwlist（LGPL） | airlane-gfw |
 | TG-Twilight/AWAvenue-Ads-Rule | airlane-ads |

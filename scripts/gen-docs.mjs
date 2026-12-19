@@ -92,6 +92,30 @@ const META = {
     desc: '局域网/私有地址规则集，内网域名与保留地址强制直连。',
     scene: '内网域名直连、私有地址不代理',
   },
+  'airlane-iran': {
+    label: '伊朗直连',
+    keywords: '伊朗规则集, 伊朗直连规则, 伊朗域名规则, geoip-ir, geosite-ir, iran-hosted-domains',
+    desc: '伊朗境内域名与 IP 直连规则集，聚合 Chocolate4U Iran-sing-box-rules（含 iran-hosted-domains 全量），命中即直连。',
+    scene: '伊朗国内网站直连、绕过制裁分流、.ir 域名直连',
+  },
+  'airlane-iran-blocked': {
+    label: '伊朗被墙',
+    keywords: '伊朗被墙规则集, 伊朗封锁名单, 伊朗代理规则, iran proxy list',
+    desc: '伊朗境内被封锁的域名规则集（bootmortis iran-hosted-domains proxy 分类），命中即走代理。',
+    scene: '伊朗境内被禁网站走代理、波斯语媒体解锁',
+  },
+  'airlane-russia': {
+    label: '俄罗斯直连',
+    keywords: '俄罗斯规则集, 俄罗斯直连规则, geoip ru, geosite category-ru, 俄国分流',
+    desc: '俄罗斯境内域名与 IP 直连规则集，聚合 GeoSite category-ru 与 GeoIP-RU，命中即直连。',
+    scene: '俄罗斯国内网站直连、.ru 域名直连、俄区服务分流',
+  },
+  'airlane-ru-blocked': {
+    label: '俄罗斯被墙',
+    keywords: '俄罗斯被墙规则集, RKN封锁名单, Re-filter规则, 俄罗斯被限制网站, antifilter',
+    desc: '俄罗斯境内被 RKN 封锁及对俄限制访问的域名/IP 规则集，聚合 Re-filter 全量名单，命中即走代理。',
+    scene: 'RKN 封锁网站走代理、YouTube 限速绕行、对俄地域限制服务解锁',
+  },
 };
 
 /** 按客户端分的 5 个订阅章节 */
@@ -108,7 +132,7 @@ const CLIENTS = [
     note: '同一 .list 文本格式，Surge rule-set / Quantumult 规则引用通用。' },
 ];
 
-const IPCIDR_MRS = new Set(['airlane-cn', 'airlane-ads', 'airlane-gfw', 'airlane-ai']); // 含 ipcidr 的集
+const IPCIDR_MRS = new Set(['airlane-cn', 'airlane-ads', 'airlane-gfw', 'airlane-ai', 'airlane-private', 'airlane-iran', 'airlane-russia', 'airlane-ru-blocked']); // 含 ipcidr 的集
 
 function catalogTable({ linkPrefix = null } = {}) {
   const rows = manifest.sets.map((s) => {
