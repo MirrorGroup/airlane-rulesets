@@ -3,3 +3,5 @@ DOMAIN-SUFFIX,googleapis.cn
 DOMAIN-SUFFIX,dl.google.com
 DOMAIN-SUFFIX,dl.l.google.com
 DOMAIN-SUFFIX,redirector.gvt1.com
+# 谷歌会把部分代理节点的访问转到 google.cn，直连时可能打不开
+DOMAIN-SUFFIX,google.cn
