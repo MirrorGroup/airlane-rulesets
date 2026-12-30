@@ -1,7 +1,54 @@
-# 谷歌商店：上游把所有 .cn 和这几个下载域名算作国内，直连时商店可能没有网络
-DOMAIN-SUFFIX,googleapis.cn
-DOMAIN-SUFFIX,dl.google.com
-DOMAIN-SUFFIX,dl.l.google.com
-DOMAIN-SUFFIX,redirector.gvt1.com
-# 谷歌会把部分代理节点的访问转到 google.cn，直连时可能打不开
+# 上游把谷歌在国内有服务器的域名算作国内。用户多半连不上这些服务器，或者网页一半直连一半代理，
+# 表现为谷歌商店没有网络、下载卡住、google.cn 打不开、网页显示不全，所以整体移出。
+
+# 谷歌网页、接口、证书
+DOMAIN-SUFFIX,google.com
 DOMAIN-SUFFIX,google.cn
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,googleapis.cn
+DOMAIN-SUFFIX,googleapis-cn.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,gstatic.cn
+DOMAIN-SUFFIX,gstatic-cn.com
+DOMAIN-SUFFIX,ggpht.cn
+DOMAIN-SUFFIX,goog
+DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-SUFFIX,recaptcha-cn.net
+DOMAIN-SUFFIX,ampproject.org
+DOMAIN-SUFFIX,crashlytics.com
+DOMAIN-SUFFIX,widevine.com
+DOMAIN-SUFFIX,googleflights.net
+
+# 谷歌商店和系统更新的下载服务器
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,gvt1-cn.com
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,gvt2-cn.com
+DOMAIN-SUFFIX,xn--ngstr-lra8j.com
+
+# YouTube
+DOMAIN-SUFFIX,googlevideo.com
+DOMAIN-SUFFIX,youtubeeducation.com
+
+# 谷歌广告和统计：交给「广告追踪」等策略处理
+DOMAIN-SUFFIX,2mdn.net
+DOMAIN-SUFFIX,admob.com
+DOMAIN-SUFFIX,app-analytics-services.com
+DOMAIN-SUFFIX,app-measurement.com
+DOMAIN-SUFFIX,dartsearch.net
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,google-analytics.com
+DOMAIN-SUFFIX,googleads.com
+DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,googleanalytics.com
+DOMAIN-SUFFIX,googleoptimize.com
+DOMAIN-SUFFIX,googlesyndication.com
+DOMAIN-SUFFIX,googletagmanager.com
+DOMAIN-SUFFIX,googletagservices.com
+DOMAIN-SUFFIX,googletraveladservices.com
+DOMAIN-SUFFIX,urchin.com
+
+# 同时在被墙名单里、不是国内服务的网站
+DOMAIN-SUFFIX,jinse.com
+DOMAIN-SUFFIX,oklink.com
+DOMAIN-SUFFIX,takungpao.com
