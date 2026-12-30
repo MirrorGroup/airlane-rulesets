@@ -1,0 +1,5 @@
+# 谷歌商店：上游把所有 .cn 和这几个下载域名算作国内，直连时商店可能没有网络
+DOMAIN-SUFFIX,googleapis.cn
+DOMAIN-SUFFIX,dl.google.com
+DOMAIN-SUFFIX,dl.l.google.com
+DOMAIN-SUFFIX,redirector.gvt1.com

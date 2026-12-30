@@ -168,7 +168,7 @@ classical rule-provider 格式，通用 Clash 系。
 
 ## 纠错与贡献
 
-发现某个域名分错流？往 `manual/{分类id}.add.txt` / `{分类id}.remove.txt` 提 PR（格式 `DOMAIN-SUFFIX,example.com` 每行一条），下次构建自动并入/剔除。也欢迎直接改 `manifest.json` 增加上游源。
+发现某个域名分错流？往 `manual/{分类id}.add.txt` / `{分类id}.remove.txt` 提 PR（格式 `DOMAIN-SUFFIX,example.com` 每行一条），下次构建自动并入/剔除。被「所有 `.cn`」这类总规则带进来的域名，写到 `{分类id}.exclude.txt`（只影响 `.srs` / `.json`）。也欢迎直接改 `manifest.json` 增加上游源。
 
 Fork 本仓 → 开启 Actions → 你就拥有自己的每日构建规则集。
 

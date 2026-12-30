@@ -8,7 +8,7 @@
  * 每个 manifest.json 里的分类:
  *   1. 下载上游源并归一化为 sing-box source JSON
  *      （.srs → decompile; Clash yaml/list、Shadowrocket conf、gfwlist → 解析;
- *        manual/{id}.add.txt / {id}.remove.txt → 人工补丁）;
+ *        manual/{id}.add.txt / {id}.remove.txt / {id}.exclude.txt → 人工补丁）;
  *   2. sing-box rule-set merge 合并 → 精确去重;
  *   3. 产出四格式: .json(source) .srs(sing-box) .yaml/.list(Clash/SR 文本) .mrs(mihomo，可选);
  *   4. 汇总 dist/manifest.json（条目数 + 各文件 sha256 + 生成时间）。
@@ -251,6 +251,24 @@ function finalizeSource(path, setId) {
   return json;
 }
 
+/**
+ * manual/{id}.exclude.txt：这些域名（含子域名）不算本集。
+ * remove 只能删掉一模一样的条目，对付不了「所有 .cn」这类总规则。
+ * 只作用于 .json/.srs；Clash 系格式写不出「除外」，保持原样。
+ */
+function applyExclude(json, setId) {
+  const exclude = loadManualRule(setId, 'exclude');
+  if (!exclude) return json;
+  const not = { invert: true };
+  for (const k of ['domain', 'domain_suffix']) if (exclude[k].length) not[k] = exclude[k];
+  if (Object.keys(not).length < 2) throw new Error(`${setId}.exclude.txt: only DOMAIN / DOMAIN-SUFFIX supported`);
+  console.log(`  manual exclude: ${Object.values(not).flat().length - 1} domains`);
+  return {
+    ...json,
+    rules: json.rules.map((r) => ({ type: 'logical', mode: 'and', rules: [r, not] })),
+  };
+}
+
 function countRules(json) {
   let n = 0;
   for (const rule of json.rules ?? []) {
@@ -312,7 +330,8 @@ for (const set of sets) {
     singbox(['rule-set', 'merge', mergedJson, ...inputs.flatMap((f) => ['-c', f])]);
     const merged = finalizeSource(mergedJson, set.id);
 
-    // .srs
+    // .srs（.json 与它内容一致，客户端的匹配模拟读 .json）
+    writeFileSync(mergedJson, JSON.stringify(applyExclude(merged, set.id)));
     const srsOut = join(OUT_DIR, `${set.id}.srs`);
     singbox(['rule-set', 'compile', mergedJson, '-o', srsOut]);
 
