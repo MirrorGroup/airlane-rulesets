@@ -172,6 +172,15 @@ classical rule-provider 格式，通用 Clash 系。
 
 Fork 本仓 → 开启 Actions → 你就拥有自己的每日构建规则集。
 
+## AirLane 的「选现成的」列表
+
+`catalog.json` 是 AirLane 添加规则集时显示的列表，推送后应用会自动取新的（最多一天，打开添加页时立即检查），不用发版。
+
+- 增删：在对应分组的 `items` 里加一行或删一行，并把 `updated` 改成当天日期。删除不影响已经添加的用户。
+- 每条：`name`（不能重复）、`desc`、`url`（必须 `https://`，支持 `.srs` / `.list` / `.txt`）。
+- 可选：`en` 英文说明，给非中文用户看；`"phone": false` 表示太大，手机上不显示。
+- 换下载地址：改 `url`，把旧地址写进 `oldUrls`，已经添加的用户会跟着换。
+
 ## 相关项目
 
 - [AirLane](https://www.airlane.cloud) — 多平台规则代理工具，内置本规则集一键启用
