@@ -1,204 +1,976 @@
 {
   "version": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "groups": [
     {
       "title": "AirLane 精选",
       "items": [
-        {"name": "AirLane-Google", "desc": "Google 全家桶，含 YouTube、Gmail", "url": "https://github.com/MirrorGroup/airlane-rulesets/releases/latest/download/airlane-google.srs"},
-        {"name": "AirLane-Microsoft", "desc": "微软服务，含 Office、OneDrive", "url": "https://github.com/MirrorGroup/airlane-rulesets/releases/latest/download/airlane-microsoft.srs"},
-        {"name": "AirLane-Apple", "desc": "Apple 服务，含 App Store、iCloud", "url": "https://github.com/MirrorGroup/airlane-rulesets/releases/latest/download/airlane-apple.srs"}
+        {
+          "name": "AirLane-Google",
+          "desc": "Google 全家桶，含 YouTube、Gmail",
+          "url": "https://github.com/MirrorGroup/airlane-rulesets/releases/latest/download/airlane-google.srs"
+        },
+        {
+          "name": "AirLane-Microsoft",
+          "desc": "微软服务，含 Office、OneDrive",
+          "url": "https://github.com/MirrorGroup/airlane-rulesets/releases/latest/download/airlane-microsoft.srs"
+        },
+        {
+          "name": "AirLane-Apple",
+          "desc": "Apple 服务，含 App Store、iCloud",
+          "url": "https://github.com/MirrorGroup/airlane-rulesets/releases/latest/download/airlane-apple.srs"
+        }
       ]
     },
     {
       "title": "伊朗和俄罗斯",
       "items": [
-        {"name": "AirLane-伊朗", "desc": "伊朗境内网站和 IP", "url": "https://github.com/MirrorGroup/airlane-rulesets/releases/latest/download/airlane-iran.srs"},
-        {"name": "AirLane-俄罗斯", "desc": "俄罗斯境内网站和 IP", "url": "https://github.com/MirrorGroup/airlane-rulesets/releases/latest/download/airlane-russia.srs"},
-        {"name": "AirLane-俄罗斯被墙", "desc": "在俄罗斯被封锁的网站", "url": "https://github.com/MirrorGroup/airlane-rulesets/releases/latest/download/airlane-ru-blocked.srs"}
+        {
+          "name": "AirLane-伊朗",
+          "desc": "伊朗境内网站和 IP",
+          "url": "https://github.com/MirrorGroup/airlane-rulesets/releases/latest/download/airlane-iran.srs"
+        },
+        {
+          "name": "AirLane-俄罗斯",
+          "desc": "俄罗斯境内网站和 IP",
+          "url": "https://github.com/MirrorGroup/airlane-rulesets/releases/latest/download/airlane-russia.srs"
+        },
+        {
+          "name": "AirLane-俄罗斯被墙",
+          "desc": "在俄罗斯被封锁的网站",
+          "url": "https://github.com/MirrorGroup/airlane-rulesets/releases/latest/download/airlane-ru-blocked.srs"
+        }
       ]
     },
     {
       "title": "AI 人工智能",
       "items": [
-        {"name": "OpenAI", "desc": "OpenAI / ChatGPT", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.list"},
-        {"name": "Anthropic", "desc": "Anthropic / Claude", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Anthropic/Anthropic.list"},
-        {"name": "Gemini", "desc": "Google Gemini", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Gemini/Gemini.list"},
-        {"name": "Copilot", "desc": "Microsoft Copilot", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Copilot/Copilot.list"},
-        {"name": "BardAI", "desc": "Google Bard AI", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BardAI/BardAI.list"}
+        {
+          "name": "OpenAI",
+          "desc": "OpenAI / ChatGPT",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.list"
+        },
+        {
+          "name": "Anthropic",
+          "desc": "Anthropic / Claude",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Anthropic/Anthropic.list"
+        },
+        {
+          "name": "Gemini",
+          "desc": "Google Gemini",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Gemini/Gemini.list"
+        },
+        {
+          "name": "Copilot",
+          "desc": "Microsoft Copilot",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Copilot/Copilot.list"
+        },
+        {
+          "name": "BardAI",
+          "desc": "Google Bard AI",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BardAI/BardAI.list"
+        }
       ]
     },
     {
       "title": "社交与通讯",
       "items": [
-        {"name": "Telegram", "desc": "Telegram", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.list"},
-        {"name": "Whatsapp", "desc": "WhatsApp", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Whatsapp/Whatsapp.list"},
-        {"name": "Discord", "desc": "Discord", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Discord/Discord.list"},
-        {"name": "Facebook", "desc": "Facebook", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Facebook/Facebook.list"},
-        {"name": "Instagram", "desc": "Instagram", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Instagram/Instagram.list"},
-        {"name": "Twitter", "desc": "X / Twitter", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.list"},
-        {"name": "KakaoTalk", "desc": "KakaoTalk", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/KakaoTalk/KakaoTalk.list"},
-        {"name": "Line", "desc": "LINE", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Line/Line.list"}
+        {
+          "name": "Telegram",
+          "desc": "Telegram",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.list"
+        },
+        {
+          "name": "Whatsapp",
+          "desc": "WhatsApp",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Whatsapp/Whatsapp.list"
+        },
+        {
+          "name": "Discord",
+          "desc": "Discord",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Discord/Discord.list"
+        },
+        {
+          "name": "Facebook",
+          "desc": "Facebook",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Facebook/Facebook.list"
+        },
+        {
+          "name": "Instagram",
+          "desc": "Instagram",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Instagram/Instagram.list"
+        },
+        {
+          "name": "Twitter",
+          "desc": "X / Twitter",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.list"
+        },
+        {
+          "name": "KakaoTalk",
+          "desc": "KakaoTalk",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/KakaoTalk/KakaoTalk.list"
+        },
+        {
+          "name": "Line",
+          "desc": "LINE",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Line/Line.list"
+        }
       ]
     },
     {
       "title": "视频与流媒体",
       "items": [
-        {"name": "YouTube", "desc": "YouTube", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.list"},
-        {"name": "Netflix", "desc": "Netflix", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix.list"},
-        {"name": "Disney", "desc": "Disney+", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Disney/Disney.list"},
-        {"name": "AmazonPrimeVideo", "desc": "Amazon Prime Video", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AmazonPrimeVideo/AmazonPrimeVideo.list"},
-        {"name": "HBO", "desc": "HBO", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/HBO/HBO.list"},
-        {"name": "Hulu", "desc": "Hulu", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Hulu/Hulu.list"},
-        {"name": "Twitch", "desc": "Twitch", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitch/Twitch.list"},
-        {"name": "TikTok", "desc": "TikTok", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TikTok/TikTok.list"},
-        {"name": "ParamountPlus", "desc": "Paramount+", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ParamountPlus/ParamountPlus.list"},
-        {"name": "Peacock", "desc": "Peacock", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Peacock/Peacock.list"},
-        {"name": "BiliBili", "desc": "哔哩哔哩", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.list"},
-        {"name": "BiliBiliIntl", "desc": "Bilibili 国际版", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBiliIntl/BiliBiliIntl.list"},
-        {"name": "PrimeVideo", "desc": "Prime Video", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PrimeVideo/PrimeVideo.list"},
-        {"name": "GlobalMedia", "desc": "全球媒体聚合规则", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GlobalMedia/GlobalMedia.list"}
+        {
+          "name": "YouTube",
+          "desc": "YouTube",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.list"
+        },
+        {
+          "name": "Netflix",
+          "desc": "Netflix",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Netflix/Netflix.list"
+        },
+        {
+          "name": "Disney",
+          "desc": "Disney+",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Disney/Disney.list"
+        },
+        {
+          "name": "AmazonPrimeVideo",
+          "desc": "Amazon Prime Video",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AmazonPrimeVideo/AmazonPrimeVideo.list"
+        },
+        {
+          "name": "HBO",
+          "desc": "HBO",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/HBO/HBO.list"
+        },
+        {
+          "name": "Hulu",
+          "desc": "Hulu",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Hulu/Hulu.list"
+        },
+        {
+          "name": "Twitch",
+          "desc": "Twitch",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitch/Twitch.list"
+        },
+        {
+          "name": "TikTok",
+          "desc": "TikTok",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TikTok/TikTok.list"
+        },
+        {
+          "name": "ParamountPlus",
+          "desc": "Paramount+",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ParamountPlus/ParamountPlus.list"
+        },
+        {
+          "name": "Peacock",
+          "desc": "Peacock",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Peacock/Peacock.list"
+        },
+        {
+          "name": "BiliBili",
+          "desc": "哔哩哔哩",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.list"
+        },
+        {
+          "name": "BiliBiliIntl",
+          "desc": "Bilibili 国际版",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBiliIntl/BiliBiliIntl.list"
+        },
+        {
+          "name": "PrimeVideo",
+          "desc": "Prime Video",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PrimeVideo/PrimeVideo.list"
+        },
+        {
+          "name": "GlobalMedia",
+          "desc": "全球媒体聚合规则",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GlobalMedia/GlobalMedia.list"
+        }
       ]
     },
     {
       "title": "音乐",
       "items": [
-        {"name": "Spotify", "desc": "Spotify", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.list"},
-        {"name": "AppleMusic", "desc": "Apple Music", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleMusic/AppleMusic.list"},
-        {"name": "YouTubeMusic", "desc": "YouTube Music", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTubeMusic/YouTubeMusic.list"},
-        {"name": "Pandora", "desc": "Pandora", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Pandora/Pandora.list"},
-        {"name": "SoundCloud", "desc": "SoundCloud", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/SoundCloud/SoundCloud.list"},
-        {"name": "Deezer", "desc": "Deezer", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Deezer/Deezer.list"},
-        {"name": "JOOX", "desc": "JOOX 音乐", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/JOOX/JOOX.list"},
-        {"name": "KKBOX", "desc": "KKBOX 音乐", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/KKBOX/KKBOX.list"},
-        {"name": "Qobuz", "desc": "Qobuz 音乐", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Qobuz/Qobuz.list"},
-        {"name": "TIDAL", "desc": "TIDAL 音乐", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TIDAL/TIDAL.list"}
+        {
+          "name": "Spotify",
+          "desc": "Spotify",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.list"
+        },
+        {
+          "name": "AppleMusic",
+          "desc": "Apple Music",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleMusic/AppleMusic.list"
+        },
+        {
+          "name": "YouTubeMusic",
+          "desc": "YouTube Music",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTubeMusic/YouTubeMusic.list"
+        },
+        {
+          "name": "Pandora",
+          "desc": "Pandora",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Pandora/Pandora.list"
+        },
+        {
+          "name": "SoundCloud",
+          "desc": "SoundCloud",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/SoundCloud/SoundCloud.list"
+        },
+        {
+          "name": "Deezer",
+          "desc": "Deezer",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Deezer/Deezer.list"
+        },
+        {
+          "name": "JOOX",
+          "desc": "JOOX 音乐",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/JOOX/JOOX.list"
+        },
+        {
+          "name": "KKBOX",
+          "desc": "KKBOX 音乐",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/KKBOX/KKBOX.list"
+        },
+        {
+          "name": "Qobuz",
+          "desc": "Qobuz 音乐",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Qobuz/Qobuz.list"
+        },
+        {
+          "name": "TIDAL",
+          "desc": "TIDAL 音乐",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TIDAL/TIDAL.list"
+        }
       ]
     },
     {
       "title": "游戏",
       "items": [
-        {"name": "Steam", "desc": "Steam", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Steam/Steam.list"},
-        {"name": "Epic", "desc": "Epic Games", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Epic/Epic.list"},
-        {"name": "PlayStation", "desc": "PlayStation", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PlayStation/PlayStation.list"},
-        {"name": "Xbox", "desc": "Xbox", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Xbox/Xbox.list"},
-        {"name": "Nintendo", "desc": "Nintendo", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Nintendo/Nintendo.list"},
-        {"name": "Ubisoft", "desc": "Ubisoft", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Ubisoft/Ubisoft.list"},
-        {"name": "EA", "desc": "EA Games", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/EA/EA.list"},
-        {"name": "Battle", "desc": "Battle.net", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Battle/Battle.list"},
-        {"name": "Riot", "desc": "Riot Games / LoL / Valorant", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Riot/Riot.list"},
-        {"name": "2KGames", "desc": "2K Games", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/2KGames/2KGames.list"},
-        {"name": "米哈游HoYoverse", "desc": "miHoYo / 原神 / 崩坏", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-mihoyo.srs", "oldUrls": ["https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/米哈游HoYoverse/米哈游HoYoverse.list"]},
-        {"name": "SteamCN", "desc": "Steam 中国区", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/SteamCN/SteamCN.list"},
-        {"name": "Supercell", "desc": "Supercell / 部落冲突", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Supercell/Supercell.list"},
-        {"name": "Rockstar", "desc": "Rockstar Games", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Rockstar/Rockstar.list"},
-        {"name": "Roblox", "desc": "Roblox", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-roblox.srs", "oldUrls": ["https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Roblox/Roblox.list"]},
-        {"name": "GameDownload", "desc": "游戏下载 CDN", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-game-platforms-download.srs", "oldUrls": ["https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GameDownload/GameDownload.list"]}
+        {
+          "name": "Steam",
+          "desc": "Steam",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Steam/Steam.list"
+        },
+        {
+          "name": "Epic",
+          "desc": "Epic Games",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Epic/Epic.list"
+        },
+        {
+          "name": "PlayStation",
+          "desc": "PlayStation",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PlayStation/PlayStation.list"
+        },
+        {
+          "name": "Xbox",
+          "desc": "Xbox",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Xbox/Xbox.list"
+        },
+        {
+          "name": "Nintendo",
+          "desc": "Nintendo",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Nintendo/Nintendo.list"
+        },
+        {
+          "name": "Ubisoft",
+          "desc": "Ubisoft",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Ubisoft/Ubisoft.list"
+        },
+        {
+          "name": "EA",
+          "desc": "EA Games",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/EA/EA.list"
+        },
+        {
+          "name": "Battle",
+          "desc": "Battle.net",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Battle/Battle.list"
+        },
+        {
+          "name": "Riot",
+          "desc": "Riot Games / LoL / Valorant",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Riot/Riot.list"
+        },
+        {
+          "name": "2KGames",
+          "desc": "2K Games",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/2KGames/2KGames.list"
+        },
+        {
+          "name": "米哈游HoYoverse",
+          "desc": "miHoYo / 原神 / 崩坏",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-mihoyo.srs",
+          "oldUrls": [
+            "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/米哈游HoYoverse/米哈游HoYoverse.list"
+          ]
+        },
+        {
+          "name": "SteamCN",
+          "desc": "Steam 中国区",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/SteamCN/SteamCN.list"
+        },
+        {
+          "name": "Supercell",
+          "desc": "Supercell / 部落冲突",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Supercell/Supercell.list"
+        },
+        {
+          "name": "Rockstar",
+          "desc": "Rockstar Games",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Rockstar/Rockstar.list"
+        },
+        {
+          "name": "Roblox",
+          "desc": "Roblox",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-roblox.srs",
+          "oldUrls": [
+            "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Roblox/Roblox.list"
+          ]
+        },
+        {
+          "name": "GameDownload",
+          "desc": "游戏下载 CDN",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-game-platforms-download.srs",
+          "oldUrls": [
+            "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GameDownload/GameDownload.list"
+          ]
+        }
       ]
     },
     {
       "title": "开发者/技术",
       "items": [
-        {"name": "GitHub", "desc": "GitHub", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/GitHub.list"},
-        {"name": "GitLab", "desc": "GitLab", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitLab/GitLab.list"},
-        {"name": "Docker", "desc": "Docker Hub", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Docker/Docker.list"},
-        {"name": "Adobe", "desc": "Adobe / Creative Cloud", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Adobe/Adobe.list"},
-        {"name": "Dropbox", "desc": "Dropbox", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Dropbox/Dropbox.list"}
+        {
+          "name": "GitHub",
+          "desc": "GitHub",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/GitHub.list"
+        },
+        {
+          "name": "GitLab",
+          "desc": "GitLab",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitLab/GitLab.list"
+        },
+        {
+          "name": "Docker",
+          "desc": "Docker Hub",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Docker/Docker.list"
+        },
+        {
+          "name": "Adobe",
+          "desc": "Adobe / Creative Cloud",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Adobe/Adobe.list"
+        },
+        {
+          "name": "Dropbox",
+          "desc": "Dropbox",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Dropbox/Dropbox.list"
+        }
       ]
     },
     {
       "title": "Google/Microsoft/Apple",
       "items": [
-        {"name": "Google", "desc": "Google 全系服务", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.list"},
-        {"name": "Microsoft", "desc": "Microsoft 全系服务", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.list"},
-        {"name": "Apple", "desc": "Apple 全系服务", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple.list"},
-        {"name": "AppleTV", "desc": "Apple TV+", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleTV/AppleTV.list"},
-        {"name": "iCloud", "desc": "iCloud", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/iCloud/iCloud.list"},
-        {"name": "OneDrive", "desc": "Microsoft OneDrive", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OneDrive/OneDrive.list"},
-        {"name": "AppStore", "desc": "Apple App Store", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppStore/AppStore.list"},
-        {"name": "AppleNews", "desc": "Apple News", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleNews/AppleNews.list"},
-        {"name": "GoogleDrive", "desc": "Google Drive", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleDrive/GoogleDrive.list"},
-        {"name": "GoogleSearch", "desc": "Google Search", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleSearch/GoogleSearch.list"},
-        {"name": "MicrosoftEdge", "desc": "Microsoft Edge", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MicrosoftEdge/MicrosoftEdge.list"},
-        {"name": "Teams", "desc": "Microsoft Teams", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Teams/Teams.list"}
+        {
+          "name": "Google",
+          "desc": "Google 全系服务",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.list"
+        },
+        {
+          "name": "Microsoft",
+          "desc": "Microsoft 全系服务",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.list"
+        },
+        {
+          "name": "Apple",
+          "desc": "Apple 全系服务",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple.list"
+        },
+        {
+          "name": "AppleTV",
+          "desc": "Apple TV+",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleTV/AppleTV.list"
+        },
+        {
+          "name": "iCloud",
+          "desc": "iCloud",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/iCloud/iCloud.list"
+        },
+        {
+          "name": "OneDrive",
+          "desc": "Microsoft OneDrive",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OneDrive/OneDrive.list"
+        },
+        {
+          "name": "AppStore",
+          "desc": "Apple App Store",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppStore/AppStore.list"
+        },
+        {
+          "name": "AppleNews",
+          "desc": "Apple News",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleNews/AppleNews.list"
+        },
+        {
+          "name": "GoogleDrive",
+          "desc": "Google Drive",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleDrive/GoogleDrive.list"
+        },
+        {
+          "name": "GoogleSearch",
+          "desc": "Google Search",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleSearch/GoogleSearch.list"
+        },
+        {
+          "name": "MicrosoftEdge",
+          "desc": "Microsoft Edge",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/MicrosoftEdge/MicrosoftEdge.list"
+        },
+        {
+          "name": "Teams",
+          "desc": "Microsoft Teams",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Teams/Teams.list"
+        }
       ]
     },
     {
       "title": "云服务/CDN",
       "items": [
-        {"name": "Cloudflare", "desc": "Cloudflare CDN", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Cloudflare/Cloudflare.list"},
-        {"name": "Amazon", "desc": "Amazon / AWS", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Amazon/Amazon.list"}
+        {
+          "name": "Cloudflare",
+          "desc": "Cloudflare CDN",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Cloudflare/Cloudflare.list"
+        },
+        {
+          "name": "Amazon",
+          "desc": "Amazon / AWS",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Amazon/Amazon.list"
+        }
       ]
     },
     {
       "title": "购物/电商",
       "items": [
-        {"name": "eBay", "desc": "eBay", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/eBay/eBay.list"},
-        {"name": "阿里巴巴", "desc": "阿里巴巴 / 1688", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-alibaba.srs", "oldUrls": ["https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/阿里巴巴/阿里巴巴.list"]}
+        {
+          "name": "eBay",
+          "desc": "eBay",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/eBay/eBay.list"
+        },
+        {
+          "name": "阿里巴巴",
+          "desc": "阿里巴巴 / 1688",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-alibaba.srs",
+          "oldUrls": [
+            "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/阿里巴巴/阿里巴巴.list"
+          ]
+        }
       ]
     },
     {
       "title": "新闻/信息/社区",
       "items": [
-        {"name": "Wikipedia", "desc": "维基百科", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Wikipedia/Wikipedia.list"},
-        {"name": "BBC", "desc": "BBC", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BBC/BBC.list"},
-        {"name": "CNN", "desc": "CNN", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/CNN/CNN.list"},
-        {"name": "NYTimes", "desc": "New York Times", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/NYTimes/NYTimes.list"}
+        {
+          "name": "Wikipedia",
+          "desc": "维基百科",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Wikipedia/Wikipedia.list"
+        },
+        {
+          "name": "BBC",
+          "desc": "BBC",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BBC/BBC.list"
+        },
+        {
+          "name": "CNN",
+          "desc": "CNN",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/CNN/CNN.list"
+        },
+        {
+          "name": "NYTimes",
+          "desc": "New York Times",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/NYTimes/NYTimes.list"
+        }
       ]
     },
     {
       "title": "广告/隐私",
       "items": [
-        {"name": "Advertising", "desc": "广告拦截", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Advertising/Advertising.list", "phone": false}
+        {
+          "name": "Advertising",
+          "desc": "广告拦截",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Advertising/Advertising.list",
+          "phone": false
+        }
       ]
     },
     {
       "title": "工具/其他",
       "items": [
-        {"name": "TeamViewer", "desc": "TeamViewer 远程控制", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TeamViewer/TeamViewer.list"},
-        {"name": "Speedtest", "desc": "Speedtest 测速", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Speedtest/Speedtest.list"},
-        {"name": "PayPal", "desc": "PayPal 支付", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PayPal/PayPal.list"},
-        {"name": "Mail", "desc": "邮件服务", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Mail/Mail.list"},
-        {"name": "Spark", "desc": "Spark 邮件客户端", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spark/Spark.list"},
-        {"name": "LastPass", "desc": "LastPass 密码管理", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/LastPass/LastPass.list"}
+        {
+          "name": "TeamViewer",
+          "desc": "TeamViewer 远程控制",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TeamViewer/TeamViewer.list"
+        },
+        {
+          "name": "Speedtest",
+          "desc": "Speedtest 测速",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Speedtest/Speedtest.list"
+        },
+        {
+          "name": "PayPal",
+          "desc": "PayPal 支付",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PayPal/PayPal.list"
+        },
+        {
+          "name": "Mail",
+          "desc": "邮件服务",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Mail/Mail.list"
+        },
+        {
+          "name": "Spark",
+          "desc": "Spark 邮件客户端",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spark/Spark.list"
+        },
+        {
+          "name": "LastPass",
+          "desc": "LastPass 密码管理",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/LastPass/LastPass.list"
+        }
+      ]
+    },
+    {
+      "title": "国内应用",
+      "items": [
+        {
+          "name": "Baidu",
+          "desc": "百度系服务",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Baidu.list"
+        },
+        {
+          "name": "Tencent",
+          "desc": "腾讯系服务",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Tencent.list"
+        },
+        {
+          "name": "ByteDance",
+          "desc": "字节跳动（抖音、头条系）",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/ByteDance.list"
+        },
+        {
+          "name": "NetEase",
+          "desc": "网易系服务",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/NetEase.list"
+        },
+        {
+          "name": "JD",
+          "desc": "京东",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/JD.list"
+        },
+        {
+          "name": "PDD",
+          "desc": "拼多多",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/PDD.list"
+        },
+        {
+          "name": "Wechat",
+          "desc": "微信",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Wechat.list"
+        },
+        {
+          "name": "DiDi",
+          "desc": "滴滴出行",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/DiDi.list"
+        },
+        {
+          "name": "Meitu",
+          "desc": "美图系",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Meitu.list"
+        },
+        {
+          "name": "Kingsoft",
+          "desc": "金山 / WPS",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Kingsoft.list"
+        },
+        {
+          "name": "Sina",
+          "desc": "新浪 / 微博",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Sina.list"
+        },
+        {
+          "name": "SohuSogo",
+          "desc": "搜狐 / 搜狗",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/SohuSogo.list"
+        },
+        {
+          "name": "Iflytek",
+          "desc": "科大讯飞",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Iflytek.list"
+        },
+        {
+          "name": "Heytap",
+          "desc": "OPPO / 欢太",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Heytap.list"
+        },
+        {
+          "name": "MI",
+          "desc": "小米系服务",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/MI.list"
+        },
+        {
+          "name": "HuaWei",
+          "desc": "华为系服务",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/HuaWei.list"
+        },
+        {
+          "name": "360",
+          "desc": "360 系服务",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/360.list"
+        },
+        {
+          "name": "TapTap",
+          "desc": "TapTap 游戏社区",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/TapTap.list"
+        },
+        {
+          "name": "TeraBox",
+          "desc": "百度网盘海外版 TeraBox",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/TeraBox.list"
+        },
+        {
+          "name": "Dubox",
+          "desc": "百度网盘 Dubox",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Dubox.list"
+        },
+        {
+          "name": "Xunlei",
+          "desc": "迅雷",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Xunlei.list"
+        },
+        {
+          "name": "TencentLolm",
+          "desc": "腾讯手游（英雄联盟手游等）",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/TencentLolm.list"
+        },
+        {
+          "name": "Marketing",
+          "desc": "营销统计域名，通常用于拦截",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Marketing.list"
+        },
+        {
+          "name": "ChinaOneKeyLogin",
+          "desc": "运营商一键登录",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/ChinaOneKeyLogin.list"
+        },
+        {
+          "name": "PublicDirectCDN",
+          "desc": "国内公共 CDN，通常直连",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/PublicDirectCDN.list"
+        },
+        {
+          "name": "AccelerateDirectSites",
+          "desc": "国内加速站点，通常直连",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AccelerateDirectSites.list"
+        }
+      ]
+    },
+    {
+      "title": "国内音视频",
+      "items": [
+        {
+          "name": "Iqiyi",
+          "desc": "爱奇艺",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Iqiyi.list"
+        },
+        {
+          "name": "IqiyiHMT",
+          "desc": "爱奇艺港澳台",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/IqiyiHMT.list"
+        },
+        {
+          "name": "Youku",
+          "desc": "优酷",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Youku.list"
+        },
+        {
+          "name": "TencentVideo",
+          "desc": "腾讯视频",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/TencentVideo.list"
+        },
+        {
+          "name": "NetEaseMusic",
+          "desc": "网易云音乐",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/NetEaseMusic.list"
+        },
+        {
+          "name": "Douyu",
+          "desc": "斗鱼直播",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Douyu.list"
+        },
+        {
+          "name": "Kuaishou",
+          "desc": "快手",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Kuaishou.list"
+        },
+        {
+          "name": "Ximalaya",
+          "desc": "喜马拉雅",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Ximalaya.list"
+        },
+        {
+          "name": "MGTVTV",
+          "desc": "芒果 TV",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/MGTVTV.list"
+        },
+        {
+          "name": "CCTV",
+          "desc": "央视网",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/CCTV.list"
+        },
+        {
+          "name": "MOO",
+          "desc": "MOO 音乐",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/MOO.list"
+        },
+        {
+          "name": "PPTVPPLive",
+          "desc": "PPTV 聚力",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/PPTVPPLive.list"
+        },
+        {
+          "name": "LeTV",
+          "desc": "乐视",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/LeTV.list"
+        },
+        {
+          "name": "BilibiliHMT",
+          "desc": "哔哩哔哩港澳台",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/BilibiliHMT.list"
+        }
+      ]
+    },
+    {
+      "title": "港澳台媒体",
+      "items": [
+        {
+          "name": "TaiWanGood",
+          "desc": "台湾常用站点",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/TaiWanGood.list"
+        },
+        {
+          "name": "ViuTV",
+          "desc": "ViuTV",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/ViuTV.list"
+        },
+        {
+          "name": "MyTVSuper",
+          "desc": "myTV SUPER",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/MyTVSuper.list"
+        },
+        {
+          "name": "EncoreTVB",
+          "desc": "TVB Encore",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/EncoreTVB.list"
+        },
+        {
+          "name": "LineTV",
+          "desc": "LINE TV",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/LineTV.list"
+        },
+        {
+          "name": "KKTV",
+          "desc": "KKTV",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/KKTV.list"
+        },
+        {
+          "name": "Bahamut",
+          "desc": "巴哈姆特",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Bahamut.list"
+        },
+        {
+          "name": "LiTV",
+          "desc": "LiTV 线上影视",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/LiTV.list"
+        }
+      ]
+    },
+    {
+      "title": "学术与金融",
+      "items": [
+        {
+          "name": "Scholar",
+          "desc": "学术站点（Google Scholar 等）",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Scholar.list"
+        },
+        {
+          "name": "PrivateTracker",
+          "desc": "PT 私有 tracker",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/PrivateTracker.list"
+        },
+        {
+          "name": "Binance",
+          "desc": "币安",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Binance.list"
+        },
+        {
+          "name": "Crypto",
+          "desc": "加密货币交易所",
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Crypto.list"
+        }
       ]
     },
     {
       "title": "按国家或地区的 IP",
       "items": [
-        {"name": "GeoIP-CN", "desc": "中国 IP 段", "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/cn.srs"},
-        {"name": "GeoIP-HK", "desc": "香港 IP 段", "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/hk.srs"},
-        {"name": "GeoIP-TW", "desc": "台湾 IP 段", "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/tw.srs"},
-        {"name": "GeoIP-JP", "desc": "日本 IP 段", "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/jp.srs"},
-        {"name": "GeoIP-US", "desc": "美国 IP 段", "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/us.srs"},
-        {"name": "GeoIP-KR", "desc": "韩国 IP 段", "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/kr.srs"},
-        {"name": "GeoIP-SG", "desc": "新加坡 IP 段", "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/sg.srs"},
-        {"name": "GeoIP-DE", "desc": "德国 IP 段", "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/de.srs"},
-        {"name": "GeoIP-UK", "desc": "英国 IP 段", "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/gb.srs", "oldUrls": ["https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/uk.srs"]},
-        {"name": "GeoIP-Private", "desc": "私有 IP 段", "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/private.srs"}
+        {
+          "name": "GeoIP-CN",
+          "desc": "中国 IP 段",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/cn.srs"
+        },
+        {
+          "name": "GeoIP-HK",
+          "desc": "香港 IP 段",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/hk.srs"
+        },
+        {
+          "name": "GeoIP-TW",
+          "desc": "台湾 IP 段",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/tw.srs"
+        },
+        {
+          "name": "GeoIP-JP",
+          "desc": "日本 IP 段",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/jp.srs"
+        },
+        {
+          "name": "GeoIP-US",
+          "desc": "美国 IP 段",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/us.srs"
+        },
+        {
+          "name": "GeoIP-KR",
+          "desc": "韩国 IP 段",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/kr.srs"
+        },
+        {
+          "name": "GeoIP-SG",
+          "desc": "新加坡 IP 段",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/sg.srs"
+        },
+        {
+          "name": "GeoIP-DE",
+          "desc": "德国 IP 段",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/de.srs"
+        },
+        {
+          "name": "GeoIP-UK",
+          "desc": "英国 IP 段",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/gb.srs",
+          "oldUrls": [
+            "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/uk.srs"
+          ]
+        },
+        {
+          "name": "GeoIP-Private",
+          "desc": "私有 IP 段",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/private.srs"
+        }
       ]
     },
     {
       "title": "常用网站合集",
       "items": [
-        {"name": "GeoSite-Google", "desc": "Google 相关域名", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google.srs"},
-        {"name": "GeoSite-YouTube", "desc": "YouTube 相关域名", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-youtube.srs"},
-        {"name": "GeoSite-Netflix", "desc": "Netflix 相关域名", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-netflix.srs"},
-        {"name": "GeoSite-Twitter", "desc": "Twitter/X 相关域名", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-twitter.srs"},
-        {"name": "GeoSite-Facebook", "desc": "Facebook 相关域名", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-facebook.srs"},
-        {"name": "GeoSite-Instagram", "desc": "Instagram 相关域名", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-instagram.srs"},
-        {"name": "GeoSite-Telegram", "desc": "Telegram 相关域名", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-telegram.srs"},
-        {"name": "GeoSite-GitHub", "desc": "GitHub 相关域名", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-github.srs"},
-        {"name": "GeoSite-Microsoft", "desc": "Microsoft 相关域名", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-microsoft.srs"},
-        {"name": "GeoSite-Apple", "desc": "Apple 相关域名", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-apple.srs"},
-        {"name": "GeoSite-Amazon", "desc": "Amazon 相关域名", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-amazon.srs"},
-        {"name": "GeoSite-Disney", "desc": "Disney+ 相关域名", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-disney.srs"},
-        {"name": "GeoSite-OpenAI", "desc": "OpenAI/ChatGPT 相关域名", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-openai.srs"},
-        {"name": "GeoSite-CN", "desc": "中国域名集合", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs"},
-        {"name": "GeoSite-Category-Ads-All", "desc": "广告拦截域名集合", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-ads-all.srs"},
-        {"name": "GeoSite-Private", "desc": "私有网络域名", "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-private.srs"},
-        {"name": "GeoSite-GFW", "desc": "GFW 封锁域名", "url": "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/gfw.list"},
-        {"name": "GeoSite-AI", "desc": "AI 服务域名（ChatGPT/Claude/Gemini 等）", "url": "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/ai.list"}
+        {
+          "name": "GeoSite-Google",
+          "desc": "Google 相关域名",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google.srs"
+        },
+        {
+          "name": "GeoSite-YouTube",
+          "desc": "YouTube 相关域名",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-youtube.srs"
+        },
+        {
+          "name": "GeoSite-Netflix",
+          "desc": "Netflix 相关域名",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-netflix.srs"
+        },
+        {
+          "name": "GeoSite-Twitter",
+          "desc": "Twitter/X 相关域名",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-twitter.srs"
+        },
+        {
+          "name": "GeoSite-Facebook",
+          "desc": "Facebook 相关域名",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-facebook.srs"
+        },
+        {
+          "name": "GeoSite-Instagram",
+          "desc": "Instagram 相关域名",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-instagram.srs"
+        },
+        {
+          "name": "GeoSite-Telegram",
+          "desc": "Telegram 相关域名",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-telegram.srs"
+        },
+        {
+          "name": "GeoSite-GitHub",
+          "desc": "GitHub 相关域名",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-github.srs"
+        },
+        {
+          "name": "GeoSite-Microsoft",
+          "desc": "Microsoft 相关域名",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-microsoft.srs"
+        },
+        {
+          "name": "GeoSite-Apple",
+          "desc": "Apple 相关域名",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-apple.srs"
+        },
+        {
+          "name": "GeoSite-Amazon",
+          "desc": "Amazon 相关域名",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-amazon.srs"
+        },
+        {
+          "name": "GeoSite-Disney",
+          "desc": "Disney+ 相关域名",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-disney.srs"
+        },
+        {
+          "name": "GeoSite-OpenAI",
+          "desc": "OpenAI/ChatGPT 相关域名",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-openai.srs"
+        },
+        {
+          "name": "GeoSite-CN",
+          "desc": "中国域名集合",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs"
+        },
+        {
+          "name": "GeoSite-Category-Ads-All",
+          "desc": "广告拦截域名集合",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-ads-all.srs"
+        },
+        {
+          "name": "GeoSite-Private",
+          "desc": "私有网络域名",
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-private.srs"
+        },
+        {
+          "name": "GeoSite-GFW",
+          "desc": "GFW 封锁域名",
+          "url": "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/gfw.list"
+        },
+        {
+          "name": "GeoSite-AI",
+          "desc": "AI 服务域名（ChatGPT/Claude/Gemini 等）",
+          "url": "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/ai.list"
+        }
       ]
     }
   ]
